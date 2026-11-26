@@ -457,7 +457,7 @@
       <div id="modalContent"></div>
     </div>
   </div>
-
+<script src="./data.js"></script>
   <script>
     /* =====================================================================
      * 数据层 (DATA LAYER) —— 未来 V2/V3 可直接抽离为独立的 data.json
@@ -482,77 +482,7 @@
     ];
 
     // 每一个文件对象都预留了 course、type、tags、role 等字段，方便寒假接 AI 脚本自动分类
-    const RESOURCES = [
-      {
-        id: "xlight-report-2026",
-        folder: "daily-life",
-        title: "X-Light Interdisciplinary Research Report: Sleep-Aid Products",
-        subtitle: "大学生使用助眠产品的心理动机与用药认知 (44-page Full Report)",
-        type: "PDF",
-        course: "X-Light Program",
-        date: "2026-11-02",
-        tags: ["X-Light", "Pharmacology", "Psychology", "Survey Analysis", "Team Project"],
-        role: "Member B2 (Pharmacy Track) — Pharmacological mechanism research, data verification, clinical boundary definition, and academic proofreading.",
-        summary: "An interdisciplinary study combining psychology and pharmacy to examine college students' sleep issues, help-seeking behaviors, and medication cognition across 129 valid survey responses and 16 commercial sleep-aid products.",
-        filePath: "./files/xlight-report.pdf",
-        highlights: [
-          "Surveyed 129 college students across China (50.39% reported sleep issues; 51.93% sleep after midnight).",
-          "Evaluated 16 sleep-aid products across 4 categories: prescription drugs, Chinese patent medicines, supplements, and aromatherapy.",
-          "Personal Contribution (B2): Reconstructed pharmacological comparison dimensions, verified active ingredients and adverse reaction boundaries, and proofread the pharmacy sections."
-        ]
-      },
-      {
-        id: "xlight-table-final",
-        folder: "daily-life",
-        title: "Sleep-Aid Pharmacological Comparison Table (Edited Final)",
-        subtitle: "X-Light 药物分析表 — Collected by B1 & B2; Edited by Rongshi Chen (B2)",
-        type: "XLSX",
-        course: "X-Light Program",
-        date: "2026-11-02",
-        tags: ["X-Light", "Pharmacology", "Dataset", "Medication Safety"],
-        role: "Co-collector & Primary Editor (B2)",
-        summary: "Structured comparison matrix of 16 sleep-aid products covering active ingredients, specifications, recommended dosage, applicable scenarios, contraindications, and regulatory status.",
-        filePath: "./files/xlight-drug-table-final.xlsx",
-        highlights: [
-          "Covers 16 products including Lemborexant, Daridorexant, Rotundine, Melatonin/GABA supplements, and herbal formulations.",
-          "Standardized dosage, contraindications, and regulatory classifications (prescription vs. OTC vs. cross-border supplements).",
-          "Includes official NMPA/manufacturer package insert references for verification."
-        ]
-      },
-      {
-        id: "xlight-table-draft",
-        folder: "daily-life",
-        title: "Sleep-Aid Pharmacological Analysis Table (Working Sheet)",
-        subtitle: "副本 Xlight 药物分析表 — Raw Collection & Structuring Sheet",
-        type: "XLSX",
-        course: "X-Light Program",
-        date: "2026-10-28",
-        tags: ["X-Light", "Pharmacology", "Working Data"],
-        role: "Data Collection & Verification (B2)",
-        summary: "Working spreadsheet used during the product screening and cross-checking phase before finalizing the 16-product comparison matrix.",
-        filePath: "./files/xlight-drug-table-draft.xlsx",
-        highlights: [
-          "Documents the screening criteria shifting from hospital prescription drugs to student-accessible e-commerce products.",
-          "Used to cross-verify label claims against actual active ingredient dosages."
-        ]
-      },
-     {
-        id: "MTH028_Ch2.8-3.2_Exam_Method_Guide_Bilingual_Expanded", // 
-        folder: "output",   
-        title: "MTH028_Ch2.8-3.2_Exam_Method_Guide_Bilingual_Expanded",
-        subtitle: "Chat GPT Output",
-        type: "PDF",       
-        course: "Portfolio",
-        date: "2026-11-24",
-        tags: ["Exam", "3.2", "2.8","guide","MTH028", "mth"],
-        role: "Author",
-        summary: "Chat GPT Output",
-        filePath: "./files/MTH028_Ch2.8-3.2_Exam_Method_Guide_Bilingual_Expanded.pdf",
-        highlights: [
-          "一般性。"
-        ]
-      }
-    ];
+    
     /* =====================================================================
      * 逻辑层 (LOGIC LAYER) —— 负责渲染文件夹、实时搜索与弹窗交互
      * ===================================================================== */
